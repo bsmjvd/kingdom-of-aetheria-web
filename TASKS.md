@@ -1,0 +1,11 @@
+﻿# Production checklist
+- [x] Hardware inspection and JPEG composition study
+- [ ] Build toolchain and project
+- [ ] Coast, terrain and mountain trails
+- [ ] Architecture and connected interiors
+- [ ] Vegetation and wildlife
+- [ ] Player and interactions
+- [ ] Water and weather
+- [ ] Lighting and sound
+- [ ] Package, measure and refine
+- [ ] Review against reference and document limitations

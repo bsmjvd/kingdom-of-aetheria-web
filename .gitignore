@@ -1,0 +1,8 @@
+﻿Local/
+Intermediate/
+Saved/
+Binaries/
+DerivedDataCache/
+Package/
+*.pdb
+*.blend1
