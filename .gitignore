@@ -6,3 +6,15 @@ DerivedDataCache/
 Package/
 *.pdb
 *.blend1
+__pycache__/
+Reports/*/Run.log
+Reports/Walk*.log
+Reports/Tour*/
+Reports/Arrival.log
+Reports/Final/*.png
+Reports/Final/*Panel.csv
+Reports/Final/Court.csv
+Reports/Final/Library.csv
+Reports/Final/Quarters.csv
+Reports/Final/Dungeon.csv
+Reports/Final/Moonlight.csv
