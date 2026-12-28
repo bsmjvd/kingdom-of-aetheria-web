@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 68">
+  <g fill="none" stroke="#ffe5a4" stroke-width="1.25">
+    <circle cx="32" cy="34" r="21.5"/>
+    <path d="M32 3 37 26 60 34 37 40 32 65 27 40 4 34 27 26Z"/>
+    <path d="m17 19 10 5M47 19 37 24M17 49l10-5m20 5-10-5M8 28l-4 1m52-1 4 1M8 40l-4-1m52 1 4-1"/>
+  </g>
+  <g fill="#ffe5a4">
+    <path fill-rule="evenodd" d="m32 1 4 25 19 8-19 6-4 26-4-26-19-6 19-8Zm0 19-3.8 14 3.8 13 3.8-13Z"/>
+    <path d="M10 12 22 21 20 24ZM54 12 44 24 42 21ZM10 56 20 44 22 47ZM54 56 42 47 44 44Z"/>
+    <circle cx="32" cy="34" r="1.6"/>
+  </g>
+</svg>
