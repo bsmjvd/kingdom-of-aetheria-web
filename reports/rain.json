@@ -1,0 +1,169 @@
+{
+  "antialias": true,
+  "browser": [
+    {
+      "brand": "Not?A_Brand",
+      "version": "24.0.0.0"
+    },
+    {
+      "brand": "Chromium",
+      "version": "152.0.7977.169"
+    }
+  ],
+  "checks": [
+    {
+      "maxError": 8.881784197001252e-16,
+      "maxRise": 0.20000002622604285,
+      "seconds": 22.25833333333271,
+      "steps": 48,
+      "x": 27.99999999999999,
+      "y": 12.12,
+      "z": 1.9765276540711643
+    },
+    {
+      "maxError": 8.881784197001252e-16,
+      "maxRise": 0.20000002622604285,
+      "seconds": 22.25833333333271,
+      "steps": 48,
+      "x": 27.99999999999999,
+      "y": 12.12,
+      "z": 1.9765276540711643
+    },
+    {
+      "maxError": 8.881784197001252e-16,
+      "maxRise": 0.20000002622604285,
+      "seconds": 22.25833333333271,
+      "steps": 48,
+      "x": 27.99999999999999,
+      "y": 12.12,
+      "z": 1.9765276540711643
+    }
+  ],
+  "complete": true,
+  "drawingBuffer": [
+    1600,
+    900
+  ],
+  "gl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1660 Ti (0x00002191) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "hidden": false,
+  "laps": [
+    {
+      "estimatedMissed60HzSlots": 0,
+      "estimatedMissedRefreshes": 0,
+      "frames": 3206,
+      "intervalsMs": {
+        "7": 1264,
+        "6.6": 3,
+        "6.7": 37,
+        "6.8": 230,
+        "6.9": 1472,
+        "7.1": 167,
+        "7.2": 33
+      },
+      "max": 7.2,
+      "overBudget": 0,
+      "p50": 6.9,
+      "p95": 7.1,
+      "p99": 7.2
+    },
+    {
+      "estimatedMissed60HzSlots": 0,
+      "estimatedMissedRefreshes": 0,
+      "frames": 3206,
+      "intervalsMs": {
+        "7": 1253,
+        "6.6": 4,
+        "6.7": 45,
+        "6.8": 259,
+        "6.9": 1419,
+        "7.1": 191,
+        "7.2": 31,
+        "7.3": 4
+      },
+      "max": 7.3,
+      "overBudget": 0,
+      "p50": 6.9,
+      "p95": 7.1,
+      "p99": 7.2
+    },
+    {
+      "estimatedMissed60HzSlots": 0,
+      "estimatedMissedRefreshes": 0,
+      "frames": 3206,
+      "intervalsMs": {
+        "7": 1204,
+        "6.6": 3,
+        "6.7": 54,
+        "6.8": 252,
+        "6.9": 1443,
+        "7.1": 206,
+        "7.2": 42,
+        "7.3": 2
+      },
+      "max": 7.3,
+      "overBudget": 0,
+      "p50": 6.9,
+      "p95": 7.1,
+      "p99": 7.2
+    }
+  ],
+  "loading": {
+    "firstDrawMs": 256,
+    "navigationToReadyMs": 847
+  },
+  "measuredAt": "2026-12-21T16:11:07.025Z",
+  "peakCalls": 49,
+  "peakTriangles": 576792,
+  "pixelRatio": 1,
+  "refreshHz": 144,
+  "runs": 3,
+  "seed": 94661,
+  "total": {
+    "estimatedMissed60HzSlots": 0,
+    "estimatedMissedRefreshes": 0,
+    "frames": 9618,
+    "intervalsMs": {
+      "7": 3721,
+      "6.6": 10,
+      "6.7": 136,
+      "6.8": 741,
+      "6.9": 4334,
+      "7.1": 564,
+      "7.2": 106,
+      "7.3": 6
+    },
+    "max": 7.3,
+    "overBudget": 0,
+    "p50": 6.9,
+    "p95": 7.1,
+    "p99": 7.2
+  },
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
+  "viewport": [
+    1600,
+    900
+  ],
+  "warmup": {
+    "estimatedMissed60HzSlots": 0,
+    "estimatedMissedRefreshes": 0,
+    "frames": 3206,
+    "intervalsMs": {
+      "7": 1262,
+      "6.6": 6,
+      "6.7": 50,
+      "6.8": 236,
+      "6.9": 1434,
+      "7.1": 183,
+      "7.2": 33,
+      "7.3": 2
+    },
+    "max": 7.3,
+    "overBudget": 0,
+    "p50": 6.9,
+    "p95": 7.1,
+    "p99": 7.2
+  },
+  "warmups": 1,
+  "weather": "rain"
+}
