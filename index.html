@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#173c4c" />
+    <link rel="icon" href="/star.svg" />
+    <title>Kingdom of Aetheria</title>
+  </head>
+  <body>
+    <canvas
+      aria-label="Kingdom of Aetheria. Walk along the beach to the stairway on your right and pass through the Sun Gate."
+      tabindex="0"
+    ></canvas>
+    <div id="hud">
+      <header>
+        <div class="wordmark">
+          <img src="/star.svg" alt="" width="58" height="60" />
+          <h1><small>Kingdom of</small>Aetheria</h1>
+        </div>
+        <nav aria-label="Game controls">
+          <button id="weather" aria-label="Rain" aria-pressed="false" title="Start rain (R)">
+            <svg class="sun" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="4.4" />
+              <path
+                d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"
+              />
+            </svg>
+            <svg class="rain" viewBox="0 0 24 24">
+              <path
+                d="M5 15A4 4 0 0 1 6 7a6 6 0 0 1 11.5.7A3.8 3.8 0 1 1 19 15M9 14l-1 3m6-3-1 3m5 1-1 3m-6-2-1 3"
+              />
+            </svg>
+            <span>Clear</span><kbd>R</kbd>
+          </button>
+          <button id="reset" title="Return to beach (Home)" aria-label="Return to beach">
+            <svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6" /></svg>
+          </button>
+          <button id="screen" title="Fullscreen (F)" aria-label="Fullscreen">
+            <svg viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4" /></svg>
+          </button>
+        </nav>
+      </header>
+      <div id="help">
+        <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move</span>
+        <span
+          ><svg viewBox="0 0 24 24">
+            <rect x="5" y="2" width="14" height="20" rx="7" />
+            <path d="M12 6v4" />
+          </svg>
+          Look</span
+        >
+        <span><kbd>Shift</kbd> Sprint</span>
+      </div>
+      <div id="arrival" role="status">The Sun Gate</div>
+    </div>
+    <output id="state">Preparing the coast…</output>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
