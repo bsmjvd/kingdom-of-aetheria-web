@@ -1,5 +1,7 @@
 # Kingdom of Aetheria · The Sun Gate
 
+**Live demo:** https://bsmjvd.github.io/kingdom-of-aetheria-web/
+
 A short first-person walk in Three.js and WebGL 2. Follow the shoreline to the right, climb the lantern-lined steps and pass between the open doors. The title **The Sun Gate** marks your arrival. You can turn around and walk back or use **Home** to return to the original view.
 
 ![The Sun Gate above the beach at spawn](reports/spawn.png)
